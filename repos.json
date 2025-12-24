@@ -1,0 +1,8 @@
+{
+  "repositories": [
+    {
+      "name": "hugo-theme-shell",
+      "url": "git@github.com:Yukuro/hugo-theme-shell.git"
+    }
+  ]
+}
